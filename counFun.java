@@ -8,7 +8,7 @@ public class counFun
 		System.out.println("Enter the number");
 		int n = sc.nextInt();
 		if(n == 0)
-		System.out.println("0 is not considered"); // this logic also we can use
+			System.out.println("0 is not considered"); // this logic also we can use
 		else
 		{
 			int res = count(n);
@@ -17,8 +17,8 @@ public class counFun
 	}
 	public static int count(int n)
 	{
-		if(n==0)
-			return 1;// this is optional beacuase '0' is also an integer
+		//if(n==0)
+		//	return 1;// this is optional beacuase '0' is also an integer
 		
 		int count = 0;
 		while(n!=0)

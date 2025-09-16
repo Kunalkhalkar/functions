@@ -19,8 +19,7 @@ public class hcffun
 		{
 			hcf = i;
 		}
-	}
-	
+	}	
 	return hcf;
 	}
 }

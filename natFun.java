@@ -1,4 +1,4 @@
-//natural numbers function
+//Write a function to find the sum of first n natural numbers.
 import java.util.*;
 public class natFun
 {
