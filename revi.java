@@ -14,7 +14,7 @@ public class revi
 		if(n == 0)
 			return rev;
 		int digit = n%10;
-		rev = digit +rev *10;
+		rev = digit + rev *10;
 		return revNum(n/10, rev);
 	}
 }

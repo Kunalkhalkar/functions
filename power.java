@@ -1,4 +1,5 @@
 //Write a program to calculate the power of a number (x^n) using recursion.
+imo
 public class power 
 {
 	public static void main(String x[])
